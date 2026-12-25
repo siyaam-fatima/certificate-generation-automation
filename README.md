@@ -47,6 +47,7 @@ The dataset contains the following fields:
 ### Generated Certificate
 ![Generated Certificate](images/generated_certificate.png)
 
+
 ## Expected Business Benefits
 - Reduced repetitive manual work.
 - Improved data accuracy.
